@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-04T01:47:19",
+  "tag": "forge_almighty_v2_r128_ep10",
+  "model_dir": "/Users/billyribeiro/models/forge-almighty",
+  "fusion_mode": "0cu_pristine_bf16_maple_v2_plus_local_mlx_divpo",
+  "gamma": 0.0,
+  "maple_adapter_sha256": "5d810b9b0325249f7a9d4d73a8333a7bc3a30e7770a355e4a4103e09c5045ed9",
+  "local_adapter_path": null,
+  "local_adapter_sha256": null,
+  "lora_pairs_fused": 372,
+  "local_lora_pairs_fused": 0,
+  "oqh3_oqe_modules_preserved": 144,
+  "max_delta_abs": 0.004352,
+  "chat_template_sha256": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+  "elapsed_sec": 32.7,
+  "disk_free_gib": 149.67
+}

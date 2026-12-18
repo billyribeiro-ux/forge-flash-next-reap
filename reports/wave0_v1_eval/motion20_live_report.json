@@ -1,0 +1,131 @@
+{
+  "total": 20,
+  "passed": 0,
+  "pass_rate_pct": 0.0,
+  "leaked_raf_total": 0,
+  "console_err_total": 0,
+  "webgl_err_total": 0,
+  "cls_violations": 0,
+  "cases": [
+    {
+      "id": "motion_bench_01",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_02",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_03",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_04",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_05",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_06",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_07",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_08",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_09",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_10",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_11",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_12",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_13",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_14",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_15",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_16",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_17",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_18",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_19",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    },
+    {
+      "id": "motion_bench_20",
+      "passed": false,
+      "reason": "missing_src_App_svelte",
+      "files": []
+    }
+  ]
+}

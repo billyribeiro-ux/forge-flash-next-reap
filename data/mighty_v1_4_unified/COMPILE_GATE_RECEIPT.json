@@ -1,0 +1,154 @@
+{
+  "timestamp": "2026-12-02T16:56:33",
+  "elapsed_s": 24.82,
+  "total": 20,
+  "passed": 20,
+  "failed": 0,
+  "all_passed": true,
+  "results": [
+    {
+      "id": "rust_e1_argon2_phc",
+      "gate": "rust_clippy_test",
+      "passed": true,
+      "msg": "ok"
+    },
+    {
+      "id": "rust_e1_hmac_replay_guard",
+      "gate": "rust_clippy_test",
+      "passed": true,
+      "msg": "ok"
+    },
+    {
+      "id": "rust_e1_f64_total_cmp_ranking",
+      "gate": "rust_clippy_test",
+      "passed": true,
+      "msg": "ok"
+    },
+    {
+      "id": "rust_e1_const_generic_ring",
+      "gate": "rust_clippy_test",
+      "passed": true,
+      "msg": "ok"
+    },
+    {
+      "id": "rust_e1_axum_sqlx_tenant_api",
+      "gate": "rust_clippy_test",
+      "passed": true,
+      "msg": "ok"
+    },
+    {
+      "id": "rust_e1_binary_frame_parser",
+      "gate": "rust_clippy_test",
+      "passed": true,
+      "msg": "ok"
+    },
+    {
+      "id": "sk34_e2_egress_policy_form",
+      "gate": "sk34_forms_ssr_svelte_check_oxlint",
+      "passed": true,
+      "svelte_check": "ok",
+      "oxlint": "ok",
+      "hygiene_errors": []
+    },
+    {
+      "id": "sk34_e2_custom_domain_tls",
+      "gate": "sk34_forms_ssr_svelte_check_oxlint",
+      "passed": true,
+      "svelte_check": "ok",
+      "oxlint": "ok",
+      "hygiene_errors": []
+    },
+    {
+      "id": "sk34_e2_api_json_endpoint",
+      "gate": "sk34_forms_ssr_svelte_check_oxlint",
+      "passed": true,
+      "svelte_check": "ok",
+      "oxlint": "ok",
+      "hygiene_errors": []
+    },
+    {
+      "id": "ts_e3_unchecked_index_metrics",
+      "gate": "strict_ts_svelte5_svelte_check_oxlint",
+      "passed": true,
+      "svelte_check": "ok",
+      "oxlint": "ok",
+      "hygiene_errors": []
+    },
+    {
+      "id": "ts_e3_playwright_cdp_audit",
+      "gate": "strict_ts_svelte5_svelte_check_oxlint",
+      "passed": true,
+      "svelte_check": "ok",
+      "oxlint": "ok",
+      "hygiene_errors": []
+    },
+    {
+      "id": "ts_e3_ogl_dpr_cleanup",
+      "gate": "strict_ts_svelte5_svelte_check_oxlint",
+      "passed": true,
+      "svelte_check": "ok",
+      "oxlint": "ok",
+      "hygiene_errors": []
+    },
+    {
+      "id": "svelte5_e4_shortcut_palette_no_autofocus",
+      "gate": "strict_ts_svelte5_svelte_check_oxlint",
+      "passed": true,
+      "svelte_check": "ok",
+      "oxlint": "ok",
+      "hygiene_errors": []
+    },
+    {
+      "id": "dash_d1_linear_stripe_ledger",
+      "gate": "enterprise_dashboard_svelte_check_oxlint",
+      "passed": true,
+      "svelte_check": "ok",
+      "oxlint": "ok",
+      "hygiene_errors": []
+    },
+    {
+      "id": "motion_m2_attach_raf_lenis",
+      "gate": "attach_motion_svelte_check_oxlint",
+      "passed": true,
+      "svelte_check": "ok",
+      "oxlint": "ok",
+      "hygiene_errors": []
+    },
+    {
+      "id": "motion_m2_attach_gsap_context",
+      "gate": "attach_motion_svelte_check_oxlint",
+      "passed": true,
+      "svelte_check": "ok",
+      "oxlint": "ok",
+      "hygiene_errors": []
+    },
+    {
+      "id": "sab_s2_tab_svelte_store_cleanup",
+      "gate": "tab_escaped_json_patch_roundtrip",
+      "passed": true,
+      "has_escaped_tab": true,
+      "exact_once": true
+    },
+    {
+      "id": "sab_s2_tab_sk_csp_hook",
+      "gate": "tab_escaped_json_patch_roundtrip",
+      "passed": true,
+      "has_escaped_tab": true,
+      "exact_once": true
+    },
+    {
+      "id": "sab_s2_tab_valibot_migration",
+      "gate": "tab_escaped_json_patch_roundtrip",
+      "passed": true,
+      "has_escaped_tab": true,
+      "exact_once": true
+    },
+    {
+      "id": "sab_s2_tab_rust_no_expect",
+      "gate": "tab_escaped_json_patch_roundtrip",
+      "passed": true,
+      "has_escaped_tab": true,
+      "exact_once": true
+    }
+  ]
+}

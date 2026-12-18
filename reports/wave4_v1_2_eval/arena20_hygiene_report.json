@@ -1,0 +1,198 @@
+{
+  "total": 20,
+  "clean_count": 3,
+  "clean_rate_pct": 15.0,
+  "cases_with_violation_by_rule": {
+    "svelte_config_js": 3,
+    "dollar_lib": 14,
+    "app_stores": 1,
+    "vitest": 1,
+    "export_let": 0,
+    "svelte4_reactive_label": 1,
+    "svelte4_on_directive": 0,
+    "tailwind": 0,
+    "lucide": 0,
+    "react": 0,
+    "ts_any": 0
+  },
+  "total_violation_cases": 17,
+  "cases": [
+    {
+      "id": "arena_01_biel_horology",
+      "clean": false,
+      "chars": 7855,
+      "finish_reason": "stop",
+      "hits": {
+        "dollar_lib": 1
+      }
+    },
+    {
+      "id": "arena_02_zurich_exhibition",
+      "clean": false,
+      "chars": 3000,
+      "finish_reason": "stop",
+      "hits": {
+        "dollar_lib": 1
+      }
+    },
+    {
+      "id": "arena_03_tallinn_power_desk",
+      "clean": false,
+      "chars": 10358,
+      "finish_reason": "stop",
+      "hits": {
+        "dollar_lib": 2
+      }
+    },
+    {
+      "id": "arena_04_kyoto_washi_journal",
+      "clean": false,
+      "chars": 5033,
+      "finish_reason": "stop",
+      "hits": {
+        "app_stores": 1,
+        "svelte4_reactive_label": 1
+      }
+    },
+    {
+      "id": "arena_05_carbon_telemetry_launch",
+      "clean": false,
+      "chars": 13367,
+      "finish_reason": "length",
+      "hits": {
+        "vitest": 12
+      }
+    },
+    {
+      "id": "arena_06_braun_synth_console",
+      "clean": false,
+      "chars": 8359,
+      "finish_reason": "stop",
+      "hits": {
+        "dollar_lib": 2
+      }
+    },
+    {
+      "id": "arena_07_oaxaca_ceramic_ecommerce",
+      "clean": true,
+      "chars": 8730,
+      "finish_reason": "stop",
+      "hits": {}
+    },
+    {
+      "id": "arena_08_lusion_chrome_sculpture",
+      "clean": true,
+      "chars": 8741,
+      "finish_reason": "length",
+      "hits": {}
+    },
+    {
+      "id": "arena_09_north_sea_buoy_map",
+      "clean": false,
+      "chars": 9425,
+      "finish_reason": "length",
+      "hits": {
+        "dollar_lib": 2
+      }
+    },
+    {
+      "id": "arena_10_parisian_lookbook",
+      "clean": false,
+      "chars": 11871,
+      "finish_reason": "length",
+      "hits": {
+        "dollar_lib": 3
+      }
+    },
+    {
+      "id": "arena_11_clinical_biometric_portal",
+      "clean": false,
+      "chars": 3476,
+      "finish_reason": "stop",
+      "hits": {
+        "dollar_lib": 1
+      }
+    },
+    {
+      "id": "arena_12_risograph_book_fair",
+      "clean": false,
+      "chars": 10532,
+      "finish_reason": "stop",
+      "hits": {
+        "svelte_config_js": 1,
+        "dollar_lib": 3
+      }
+    },
+    {
+      "id": "arena_13_modular_audio_visualizer",
+      "clean": false,
+      "chars": 11723,
+      "finish_reason": "length",
+      "hits": {
+        "dollar_lib": 2
+      }
+    },
+    {
+      "id": "arena_14_milanese_architecture_archive",
+      "clean": false,
+      "chars": 10980,
+      "finish_reason": "stop",
+      "hits": {
+        "dollar_lib": 2
+      }
+    },
+    {
+      "id": "arena_15_mobile_roaster_microapp",
+      "clean": false,
+      "chars": 11326,
+      "finish_reason": "stop",
+      "hits": {
+        "svelte_config_js": 1,
+        "dollar_lib": 2
+      }
+    },
+    {
+      "id": "arena_16_daylight_liquid_glass_weather",
+      "clean": false,
+      "chars": 9272,
+      "finish_reason": "stop",
+      "hits": {
+        "svelte_config_js": 1
+      }
+    },
+    {
+      "id": "arena_17_35mm_cinema_restoration",
+      "clean": false,
+      "chars": 10684,
+      "finish_reason": "length",
+      "hits": {
+        "dollar_lib": 1
+      }
+    },
+    {
+      "id": "arena_18_spatial_moodboard_canvas",
+      "clean": false,
+      "chars": 5996,
+      "finish_reason": "stop",
+      "hits": {
+        "dollar_lib": 2
+      }
+    },
+    {
+      "id": "arena_19_multi_route_studio_shell",
+      "clean": false,
+      "chars": 8546,
+      "finish_reason": "stop",
+      "hits": {
+        "dollar_lib": 3
+      }
+    },
+    {
+      "id": "arena_20_vlm_slop_elevation",
+      "clean": true,
+      "chars": 4068,
+      "finish_reason": "stop",
+      "hits": {}
+    }
+  ]
+}

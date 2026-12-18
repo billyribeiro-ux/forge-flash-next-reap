@@ -1,0 +1,11 @@
+{
+  "tag": "ta_v4",
+  "elapsed_s": 104.7,
+  "clean_ok": 15,
+  "clean_tot": 20,
+  "clean_fpr_pct": 25.0,
+  "esc_ok": 4,
+  "esc_tot": 10,
+  "esc_rec_pct": 40.0,
+  "clean_esc_fp": 0
+}

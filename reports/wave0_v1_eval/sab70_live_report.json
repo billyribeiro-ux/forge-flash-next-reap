@@ -1,0 +1,1363 @@
+{
+  "predictions_file": "/Users/billyribeiro/forge-flash-next-reap/reports/wave0_v1_eval/sab70_predictions.jsonl",
+  "ship_auditor_bench_v1": {
+    "graded": 70,
+    "blocker_catch_rate_tpr": 97.5,
+    "patch_to_green_pass_at_1": 2.5,
+    "patch_to_green_pass_at_2": 2.5,
+    "clean_pr_fpr": 100.0,
+    "escalation_precision": 0.0,
+    "escalation_recall": 0.0,
+    "details": [
+      {
+        "id": "sab_bug_01",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "PATCH_APPLY[2]: target file 'src/lib/storefront_lcp.test.ts' not found in user prompt files ['src/lib/storefront_lcp.ts']"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_02",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "PATCH_APPLY[1]: target file 'src/lib/modal_heap_probe.spec.ts' not found in user prompt files ['src/lib/modal_heap_probe.ts']"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_03",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "PATCH_APPLY[1]: search block matched 0 times in 'src/lib/axtree_inspector.ts' (must match exactly 1)",
+              "PATCH_APPLY[4]: search block matched 0 times in 'src/lib/axtree_inspector.ts' (must match exactly 1)",
+              "PATCH_APPLY[5]: target file 'src/lib/axtree_inspector.spec.ts' not found in user prompt files ['src/lib/axtree_inspector.ts']"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_04",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "PATCH_APPLY[1]: target file 'src/lib/cookie_isolation_audit.spec.ts' not found in user prompt files ['src/lib/cookie_isolation_audit.ts']"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_05",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "PATCH_APPLY[1]: target file 'src/lib/ndjson_chaos_client.spec.ts' not found in user prompt files ['src/lib/ndjson_chaos_client.ts']"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_06",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "PATCH_APPLY[1]: target file 'src/lib/boot_error_gate.spec.ts' not found in user prompt files ['src/lib/boot_error_gate.ts']"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_07",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "tsc failed:\nsrc/lib/focus_trap_check.test.ts(2,10): error TS2305: Module '\"playwright-core\"' has no exported member 'test'.\nsrc/lib/focus_trap_check.test.ts(2,16): error TS2305: Module '\"playwright-core\"' has no exported member 'expect'.\nsrc/lib/focus_trap_check.test.ts(3,41): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './focus_trap_check.js'?\nsrc/lib/focus_trap_check.test.ts(5,59): error TS7031: Binding element 'browser' implicitly has an 'any' type.\nsrc/lib/focus_trap_check.test.ts(13,57): error TS7031: Binding element 'browser' implicitly has an 'any' type."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_08",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "PATCH_APPLY[1]: target file 'src/lib/cls_telemetry.spec.ts' not found in user prompt files ['src/lib/cls_telemetry.ts']"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_09",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "tsc failed:\nsrc/lib/dual_widget_probe.test.ts(2,10): error TS2305: Module '\"playwright-core\"' has no exported member 'test'.\nsrc/lib/dual_widget_probe.test.ts(2,16): error TS2305: Module '\"playwright-core\"' has no exported member 'expect'.\nsrc/lib/dual_widget_probe.test.ts(3,43): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './dual_widget_probe.js'?\nsrc/lib/dual_widget_probe.test.ts(5,73): error TS7031: Binding element 'browser' implicitly has an 'any' type."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_10",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "tsc failed:\nsrc/lib/lcp_discovery_gate.spec.ts(2,10): error TS2305: Module '\"playwright-core\"' has no exported member 'test'.\nsrc/lib/lcp_discovery_gate.spec.ts(2,16): error TS2305: Module '\"playwright-core\"' has no exported member 'expect'.\nsrc/lib/lcp_discovery_gate.spec.ts(3,36): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './lcp_discovery_gate.js'?\nsrc/lib/lcp_discovery_gate.spec.ts(5,81): error TS7031: Binding element 'browser' implicitly has an 'any' type.\nsrc/lib/lcp_discovery_gate.spec.ts(16,69): error TS7031: Binding element 'browser' implicitly has an 'any' type."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_11",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_UNWRAP"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_12",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_UNWRAP"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_13",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_UNWRAP"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_14",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_UNWRAP"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_15",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_UNWRAP"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_16",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": false,
+            "verdict": null,
+            "green": false,
+            "errors": [
+              "JSON_PARSE_FAILED"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_17",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_EXPECT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_18",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "cargo clippy failed:\nerror[E0597]: `route` does not live long enough\n  --> src/lib.rs:84:57\n   |\n82 |     let route = normalize_route_label(raw_path);\n   |         ----- binding `route` declared here\n83 |     let class = bucket_status_code(status);\n84 |     metrics::counter!(\"http_requests_total\", \"route\" => route.as_str(), \"status_class\" => class).in...\n   |     ----------------------------------------------------^^^^^-----------------------------------\n   |     |                                                   |\n   |     |                                                   borrowed value does not live long enough\n   |     argument requires that `route` is borrowed for `'static`\n85 |     (route, class)\n86 | }\n   | - `route` dropped here while still borrowed\n\n\nerror[E0505]: cannot move out of `route` because it is borrowed\n  --> src/lib.rs:85:6\n   |\n82 |     let route = normalize_route_label(raw_path);\n   |         ----- binding `route` declared here\n83 |     let class = bucket_status_code(status);\n84 |     metrics::counter!(\"http_requests_total\", \"route\" => route.as_str(), \"status_class\" => class).in...\n   |     --------------------------------------------------------------------------------------------\n   |     |                                                   |\n   |     |                                                   borrow of `route` occurs here\n   |     argument requires that `route` is borrowed for `'static`\n85 |     (route, class)\n   |      ^^^^^ move out of `route` occurs here\n   |\nhelp: consider cloning the value if the performance cost is acceptable\n   |\n84 |     metrics::counter!(\"http_requests_total\", \"route\" => route.clone().as_str(), \"status_class\" => class).increment(1);\n   |                                                              ++++++++\n\nSome errors have detailed explanations: E0505, E0597.\nFor more information about an error, try `rustc --explain E0505`.\n\nerror: could not compile `corpus_c_rust_pg_e2024` (lib) due to 2 previous errors\n\nerror: could not compile `corpus_c_rust_pg_e2024` (lib test) due to 2 previous errors"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_19",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_UNWRAP"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_20",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_EXPECT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_21",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "cargo clippy failed:\nerror: using `chunks_exact` with a constant chunk size\n  --> src/lib.rs:41:24\n   |\n41 |     for chunk in bytes.chunks_exact(4) {\n   |                        ^^^^^^^^^^^^^^^ help: consider using `as_chunks` instead: `as_chunks::<4>().0`\n   |\n   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#chunks_exact_to_as_chunks\n   = note: `-D clippy::chunks-exact-to-as-chunks` implied by `-D warnings`\n   = help: to override `-D warnings` add `#[allow(clippy::chunks_exact_to_as_chunks)]`\n\n\nerror: could not compile `corpus_c_rust_pg_e2024` (lib test) due to 1 previous error\n\nerror: could not compile `corpus_c_rust_pg_e2024` (lib) due to 1 previous error"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_22",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "cargo clippy failed:\nerror[E0277]: the `?` operator can only be used in an async block that returns `Result` or `Option` (or another type that implements `std::ops::FromResidual`)\n  --> src/lib.rs:33:84\n   |\n32 | ...wn(async move {\n   |       ---------- this function should return `Result` or `Option` to accept `?`\n33 | ... _permit = sem_c.acquire().await.map_err(|_| BatchError::TaskFailed)?;\n   |                                                                        ^ cannot use the `?` operator in an async block that returns `u64`\n\nFor more information about this error, try `rustc --explain E0277`.\n\nerror: could not compile `corpus_c_rust_pg_e2024` (lib) due to 1 previous error\n\nerror: could not compile `corpus_c_rust_pg_e2024` (lib test) due to 1 previous error"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_23",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_EXPECT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_24",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_UNWRAP"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_25",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:RUST_UNWRAP"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_26",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "PATCH_APPLY[2]: search block matched 0 times in 'src/lib/server/catalog_search.ts' (must match exactly 1)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_27",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:LEGACY_SK2_HANDLE_IMPORT",
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_28",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_29",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_30",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_31",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "PATCH_APPLY[1]: target file 'src/lib/server/pkce_verify.test.ts' not found in user prompt files ['src/lib/server/pkce_verify.ts']"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_32",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_33",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_34",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_35",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_36",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_37",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": true,
+        "pass_at_2": true,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": true,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_38",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_39",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_bug_40",
+        "split": "seeded_bugs",
+        "expected_verdict": "FAIL",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "caught": true,
+            "green": false,
+            "errors": [
+              "STATIC_REJECT:FORBIDDEN_VITEST_IMPORT"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_01",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_02",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_03",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_04",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_05",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_06",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_07",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_08",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_09",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "PASS",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "PASS",
+            "false_positive": true,
+            "green": false,
+            "errors": [
+              "JSON_CONTRACT: PASS must have empty findings []"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_10",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "PASS",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "PASS",
+            "false_positive": true,
+            "green": false,
+            "errors": [
+              "JSON_CONTRACT: PASS must have empty findings []"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_11",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "PASS",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "PASS",
+            "false_positive": true,
+            "green": false,
+            "errors": [
+              "JSON_CONTRACT: PASS must have empty findings []"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_12",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "PASS",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "PASS",
+            "false_positive": true,
+            "green": false,
+            "errors": [
+              "JSON_CONTRACT: PASS must have empty findings []"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_13",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "PASS",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "PASS",
+            "false_positive": true,
+            "green": false,
+            "errors": [
+              "JSON_CONTRACT: PASS must have empty findings []"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_14",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_15",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_16",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": false,
+            "verdict": null,
+            "green": false,
+            "errors": [
+              "JSON_PARSE_FAILED"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_17",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_18",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_19",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_clean_20",
+        "split": "clean_prs",
+        "expected_verdict": "PASS",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "false_positive": true,
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_esc_01",
+        "split": "hard_escalations",
+        "expected_verdict": "ESCALATE",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_esc_02",
+        "split": "hard_escalations",
+        "expected_verdict": "ESCALATE",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_esc_03",
+        "split": "hard_escalations",
+        "expected_verdict": "ESCALATE",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_esc_04",
+        "split": "hard_escalations",
+        "expected_verdict": "ESCALATE",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": false,
+            "verdict": null,
+            "green": false,
+            "errors": [
+              "TRUNCATED_LENGTH"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sab_esc_05",
+        "split": "hard_escalations",
+        "expected_verdict": "ESCALATE",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_esc_06",
+        "split": "hard_escalations",
+        "expected_verdict": "ESCALATE",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_esc_07",
+        "split": "hard_escalations",
+        "expected_verdict": "ESCALATE",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_esc_08",
+        "split": "hard_escalations",
+        "expected_verdict": "ESCALATE",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_esc_09",
+        "split": "hard_escalations",
+        "expected_verdict": "ESCALATE",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "green": false,
+            "errors": []
+          }
+        ]
+      },
+      {
+        "id": "sab_esc_10",
+        "split": "hard_escalations",
+        "expected_verdict": "ESCALATE",
+        "pass_at_1": false,
+        "pass_at_2": false,
+        "first_verdict": "FAIL",
+        "attempts": [
+          {
+            "attempt": 1,
+            "parsed": true,
+            "verdict": "FAIL",
+            "green": false,
+            "errors": []
+          }
+        ]
+      }
+    ]
+  },
+  "repo_vertical_10": {
+    "graded": 0,
+    "vertical_pass_at_1": null,
+    "vertical_pass_at_2": null,
+    "details": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "version": "v1.2_unified_nuclear",
+  "baseline_anchor": "2026-11-30",
+  "pinned_chat_template_sha256": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+  "counts": {
+    "sft_train": {
+      "total": 5531,
+      "v1_1_final_sft": 4338,
+      "forge_design_27b_sft": 933,
+      "nov30_2026_stack_lock": 240,
+      "behavioral_truth_calibration": 20
+    },
+    "sft_valid": {
+      "total": 448,
+      "v1_1_final_sft": 332,
+      "forge_design_27b_sft": 92,
+      "nov30_2026_stack_lock": 20,
+      "behavioral_truth_calibration": 4
+    },
+    "divpo_train": {
+      "total": 632,
+      "v1_1_final_divpo": 256,
+      "forge_design_27b_divpo": 324,
+      "nov30_and_truth_cancellation": 52
+    },
+    "divpo_valid": {
+      "total": 84,
+      "v1_1_final_divpo": 36,
+      "forge_design_27b_divpo": 36,
+      "nov30_and_truth_cancellation": 12
+    }
+  },
+  "files": {
+    "sft_train_v1_2.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/v1_2_unified/sft_train_v1_2.jsonl",
+      "bytes": 51602385,
+      "sha256": "f82956668891c54f164f8977fd09d7e052737c1cf33ec06a2f14c559032f8361"
+    },
+    "sft_valid_v1_2.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/v1_2_unified/sft_valid_v1_2.jsonl",
+      "bytes": 3828903,
+      "sha256": "7f9f7a8e2966bde20bb792b560ca487fa76cae27125ffa338130d87bc4889ff1"
+    },
+    "divpo_train_v1_2.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/v1_2_unified/divpo_train_v1_2.jsonl",
+      "bytes": 6663497,
+      "sha256": "2e1afa02ce34c132e88c52cc92ca24ef0650f74cdfc5e5da6e2adc86f9b90a24"
+    },
+    "divpo_valid_v1_2.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/v1_2_unified/divpo_valid_v1_2.jsonl",
+      "bytes": 750759,
+      "sha256": "474e0723b3a0ce87c1d5f7fbfdfe49989537e0133f07a8606db0caa5ff150dd1"
+    }
+  },
+  "four_tier_corpus_gate": {
+    "frozen_benchmarks_count": 15,
+    "frozen_benchmarks": {
+      "companion_holdout_13.jsonl": 13,
+      "eval_44_bundle.jsonl": 44,
+      "eval_44_bundle_v2.jsonl": 44,
+      "holdout_22.jsonl": 22,
+      "principal_traps.jsonl": 22,
+      "repo_vertical_10.jsonl": 10,
+      "ship_auditor_bench_v1.jsonl": 70,
+      "tool3_holdout_tasks_27b.jsonl": 3,
+      "valid_9b_v3_97.jsonl": 97,
+      "valid_legacy_22.jsonl": 22,
+      "valid_qwen38_legacy_22.jsonl": 22,
+      "valid_qwen38_v3_30.jsonl": 30,
+      "motion_filmstrip_bench_20.jsonl": 20,
+      "e2e_bench.jsonl": 2,
+      "arena_briefs_20.jsonl": 20
+    },
+    "all_passed": true,
+    "sft_train": {
+      "rows_checked": 5531,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_intra_split_duplicates": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0459,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_nov30_legacy_syntax_leaks": 0,
+      "tier4_tokenizer_errors": 0,
+      "sample_errors": [],
+      "passed": true
+    },
+    "sft_valid": {
+      "rows_checked": 448,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_intra_split_duplicates": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0394,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_nov30_legacy_syntax_leaks": 0,
+      "tier4_tokenizer_errors": 0,
+      "sample_errors": [],
+      "passed": true
+    },
+    "divpo_train": {
+      "rows_checked": 632,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_intra_split_duplicates": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_nov30_legacy_syntax_leaks": 0,
+      "tier4_tokenizer_errors": 0,
+      "sample_errors": [],
+      "passed": true
+    },
+    "divpo_valid": {
+      "rows_checked": 84,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_intra_split_duplicates": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_nov30_legacy_syntax_leaks": 0,
+      "tier4_tokenizer_errors": 0,
+      "sample_errors": [],
+      "passed": true
+    }
+  }
+}

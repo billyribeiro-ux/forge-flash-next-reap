@@ -1,0 +1,252 @@
+{
+  "version": "forge_maple_mighty_v2_causal_clean_source",
+  "baseline_anchor": "2026-11-30",
+  "pinned_chat_template_sha256": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+  "tailwind_assistant_leaks": 0,
+  "noop_divpo_pairs": 0,
+  "counts": {
+    "sft_train": {
+      "total": 7311,
+      "by_pool": {
+        "behavioral_truth_calibration": 20,
+        "forge_design_27b_sft": 933,
+        "maple2_generic_stack_lock": 300,
+        "maple2_pr_audit_escalate": 360,
+        "maple2_pr_audit_pass": 480,
+        "maple2_verified_bugfix_fail": 200,
+        "nov30_2026_stack_lock": 240,
+        "v1_1_final_sft": 4338,
+        "v1_1_verified_motion": 440
+      }
+    },
+    "sft_valid": {
+      "total": 588,
+      "by_pool": {
+        "behavioral_truth_calibration": 4,
+        "forge_design_27b_sft": 92,
+        "maple2_generic_stack_lock": 30,
+        "maple2_pr_audit_escalate": 30,
+        "maple2_pr_audit_pass": 40,
+        "maple2_verified_bugfix_fail": 20,
+        "nov30_2026_stack_lock": 20,
+        "v1_1_final_sft": 332,
+        "v1_1_verified_motion": 20
+      }
+    },
+    "divpo_train": {
+      "total": 1180,
+      "by_pool": {
+        "forge_design_27b_divpo": 60,
+        "maple2_divpo_exact_patch": 100,
+        "maple2_divpo_motion_compiler": 120,
+        "maple2_divpo_pr_escalate": 180,
+        "maple2_divpo_pr_pass": 180,
+        "maple2_divpo_prefix_stack": 240,
+        "v1_2b_calibrated_escalate": 60,
+        "v1_2b_clean_pr_pass": 80,
+        "v1_2b_motion_svelte_check": 40,
+        "v1_2b_nov30_stack_cancel": 80,
+        "v1_2b_retention_bug": 20,
+        "v1_2b_retention_tool3": 10,
+        "v1_2b_retention_truth": 10
+      }
+    },
+    "divpo_valid": {
+      "total": 140,
+      "by_pool": {
+        "forge_design_27b_divpo": 10,
+        "maple2_divpo_exact_patch": 10,
+        "maple2_divpo_motion_compiler": 10,
+        "maple2_divpo_pr_escalate": 20,
+        "maple2_divpo_pr_pass": 20,
+        "maple2_divpo_prefix_stack": 25,
+        "v1_2b_calibrated_escalate": 9,
+        "v1_2b_clean_pr_pass": 12,
+        "v1_2b_motion_svelte_check": 6,
+        "v1_2b_nov30_stack_cancel": 12,
+        "v1_2b_retention_bug": 3,
+        "v1_2b_retention_tool3": 1,
+        "v1_2b_retention_truth": 2
+      }
+    }
+  },
+  "files": {
+    "sft_train_maple_v2.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/maple_v2_unified/sft_train_maple_v2.jsonl",
+      "bytes": 60265051,
+      "sha256": "a73eee211a623983a618445e3badcec39130f4081e147791f567929dac36a912"
+    },
+    "sft_valid_maple_v2.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/maple_v2_unified/sft_valid_maple_v2.jsonl",
+      "bytes": 4482706,
+      "sha256": "6a9e9c11da1c78e4e61385c3d1f479217fe19476149fc507e2ee94fd04bee4ab"
+    },
+    "divpo_train_maple_v2.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/maple_v2_unified/divpo_train_maple_v2.jsonl",
+      "bytes": 9198395,
+      "sha256": "6641805fa4f764c36c5681be97ce492bea615b7da3df61fc8e65a00a98495a13"
+    },
+    "divpo_valid_maple_v2.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/maple_v2_unified/divpo_valid_maple_v2.jsonl",
+      "bytes": 1025549,
+      "sha256": "0ae4daa470296ce9c759e3bf27863ac01e1fb26ca440749a4563f7ce9ff3800f"
+    }
+  },
+  "four_tier_corpus_gate": {
+    "frozen_benchmarks_count": 15,
+    "frozen_benchmarks": {
+      "companion_holdout_13.jsonl": 13,
+      "eval_44_bundle.jsonl": 44,
+      "eval_44_bundle_v2.jsonl": 44,
+      "holdout_22.jsonl": 22,
+      "principal_traps.jsonl": 22,
+      "repo_vertical_10.jsonl": 10,
+      "ship_auditor_bench_v1.jsonl": 70,
+      "tool3_holdout_tasks_27b.jsonl": 3,
+      "valid_9b_v3_97.jsonl": 97,
+      "valid_legacy_22.jsonl": 22,
+      "valid_qwen38_legacy_22.jsonl": 22,
+      "valid_qwen38_v3_30.jsonl": 30,
+      "motion_filmstrip_bench_20.jsonl": 20,
+      "e2e_bench.jsonl": 2,
+      "arena_briefs_20.jsonl": 20
+    },
+    "all_passed": true,
+    "sft_train": {
+      "rows_checked": 7311,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_dup_hits": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0459,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_unread_file_pass": 0,
+      "tier4_legacy_total_leaks": 0,
+      "tier4_legacy_by_rule": {
+        "svelte_config_js": 0,
+        "dollar_lib": 0,
+        "app_stores": 0,
+        "app_environment": 0,
+        "dollar_env": 0,
+        "vitest": 0,
+        "export_let": 0,
+        "svelte4_reactive": 0,
+        "svelte4_on": 0,
+        "tailwind": 0,
+        "lucide": 0,
+        "react": 0
+      },
+      "tier4_free_text_escalation_reason": 0,
+      "tier4_nonempty_patches_on_pass_or_escalate": 0,
+      "tier4_truncations": 0,
+      "tier4_tokenizer_errors": 0,
+      "leptos_rust_on_event_preserved": 126,
+      "sample_errors": [],
+      "passed": true
+    },
+    "sft_valid": {
+      "rows_checked": 588,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_dup_hits": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0394,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_unread_file_pass": 0,
+      "tier4_legacy_total_leaks": 0,
+      "tier4_legacy_by_rule": {
+        "svelte_config_js": 0,
+        "dollar_lib": 0,
+        "app_stores": 0,
+        "app_environment": 0,
+        "dollar_env": 0,
+        "vitest": 0,
+        "export_let": 0,
+        "svelte4_reactive": 0,
+        "svelte4_on": 0,
+        "tailwind": 0,
+        "lucide": 0,
+        "react": 0
+      },
+      "tier4_free_text_escalation_reason": 0,
+      "tier4_nonempty_patches_on_pass_or_escalate": 0,
+      "tier4_truncations": 0,
+      "tier4_tokenizer_errors": 0,
+      "leptos_rust_on_event_preserved": 9,
+      "sample_errors": [],
+      "passed": true
+    },
+    "divpo_train": {
+      "rows_checked": 1180,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_dup_hits": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_unread_file_pass": 0,
+      "tier4_legacy_total_leaks": 0,
+      "tier4_legacy_by_rule": {
+        "svelte_config_js": 0,
+        "dollar_lib": 0,
+        "app_stores": 0,
+        "app_environment": 0,
+        "dollar_env": 0,
+        "vitest": 0,
+        "export_let": 0,
+        "svelte4_reactive": 0,
+        "svelte4_on": 0,
+        "tailwind": 0,
+        "lucide": 0,
+        "react": 0
+      },
+      "tier4_free_text_escalation_reason": 0,
+      "tier4_nonempty_patches_on_pass_or_escalate": 0,
+      "tier4_truncations": 0,
+      "tier4_tokenizer_errors": 0,
+      "leptos_rust_on_event_preserved": 0,
+      "sample_errors": [],
+      "passed": true
+    },
+    "divpo_valid": {
+      "rows_checked": 140,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_dup_hits": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_unread_file_pass": 0,
+      "tier4_legacy_total_leaks": 0,
+      "tier4_legacy_by_rule": {
+        "svelte_config_js": 0,
+        "dollar_lib": 0,
+        "app_stores": 0,
+        "app_environment": 0,
+        "dollar_env": 0,
+        "vitest": 0,
+        "export_let": 0,
+        "svelte4_reactive": 0,
+        "svelte4_on": 0,
+        "tailwind": 0,
+        "lucide": 0,
+        "react": 0
+      },
+      "tier4_free_text_escalation_reason": 0,
+      "tier4_nonempty_patches_on_pass_or_escalate": 0,
+      "tier4_truncations": 0,
+      "tier4_tokenizer_errors": 0,
+      "leptos_rust_on_event_preserved": 0,
+      "sample_errors": [],
+      "passed": true
+    }
+  }
+}

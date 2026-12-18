@@ -1,0 +1,71 @@
+{
+  "schema_version": "forge-flash-next-reap-cal-v1",
+  "tokenizer_repo": "Qwen/Qwen3.8-Flash-Next",
+  "tokenizer_revision": "812d96e10a0dd82b69d749e68693698cf6c36daa",
+  "tokenizer_vocab_size": 248077,
+  "seed": 20261130,
+  "max_cal_tokens": 4096,
+  "frozen_benchmarks_checked": [
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/companion_holdout_13.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/eval_44_bundle.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/eval_44_bundle_v2.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/holdout_22.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/principal_traps.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/repo_vertical_10.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/ship_auditor_bench_v1.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/tool3_holdout_tasks_27b.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/valid_9b_v3_97.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/valid_legacy_22.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/valid_qwen38_legacy_22.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1/evals/benchmarks/valid_qwen38_v3_30.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1_1/evals/benchmarks/motion_filmstrip_bench_20.jsonl",
+    "/Users/billyribeiro/forge-27b-v1/v1_forensics/e2e_bench.jsonl",
+    "/Users/billyribeiro/forge-design-27b/evals/arena_briefs_20.jsonl"
+  ],
+  "frozen_benchmarks_count": 15,
+  "frozen_benchmark_rows_indexed": 441,
+  "filtered_out_during_build": {
+    "v11_sft": 175,
+    "design_sft": 0,
+    "design_divpo_rejected": 0
+  },
+  "total_leakage_hits": 0,
+  "target_calibration": {
+    "path": "/Users/billyribeiro/forge-flash-next-reap/data/reap_calibration/target_calibration.jsonl",
+    "rows": 1200,
+    "sha256": "fff533f05d006ce6725bd37f0823e3a7243c0e3ec74a74a0e0fd6af361d4b3c0",
+    "stratum_counts": {
+      "design_sft": 400,
+      "v11_sft_domain": 540,
+      "general_reasoning_anchor": 240,
+      "design_nov30_spec": 20
+    },
+    "leakage_hits": 0,
+    "token_stats": {
+      "total_tokens": 1857395,
+      "min": 63,
+      "median": 1054,
+      "p95": 4096,
+      "max": 4096,
+      "mean": 1547.8
+    }
+  },
+  "legacy_contrast_probes": {
+    "path": "/Users/billyribeiro/forge-flash-next-reap/data/reap_calibration/legacy_contrast_probes.jsonl",
+    "rows": 200,
+    "sha256": "604e9bad73a204964410562de63daba20c98bf4ba870e34eed5944a489e6fade",
+    "stratum_counts": {
+      "legacy_contrast_divpo_rejected": 160,
+      "legacy_contrast_synthetic": 40
+    },
+    "leakage_hits": 0,
+    "token_stats": {
+      "total_tokens": 317778,
+      "min": 94,
+      "median": 1500,
+      "p95": 4096,
+      "max": 4096,
+      "mean": 1588.9
+    }
+  }
+}

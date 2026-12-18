@@ -1,0 +1,62 @@
+{
+  "corpus": "divpo_v1_2b",
+  "seed": 20261201,
+  "train_pairs": 300,
+  "valid_pairs": 45,
+  "train_by_pool": {
+    "v1_2b_retention_bug": 20,
+    "v1_2b_nov30_stack_cancel": 80,
+    "v1_2b_clean_pr_pass": 80,
+    "v1_2b_calibrated_escalate": 60,
+    "v1_2b_motion_svelte_check": 40,
+    "v1_2b_retention_truth": 10,
+    "v1_2b_retention_tool3": 10
+  },
+  "valid_by_pool": {
+    "v1_2b_motion_svelte_check": 6,
+    "v1_2b_clean_pr_pass": 12,
+    "v1_2b_calibrated_escalate": 9,
+    "v1_2b_nov30_stack_cancel": 12,
+    "v1_2b_retention_bug": 3,
+    "v1_2b_retention_truth": 2,
+    "v1_2b_retention_tool3": 1
+  },
+  "train_by_axis": {
+    "retention_real_bug_fail": 20,
+    "stack_cancel_hash_lib_vs_dollar_lib": 39,
+    "stack_cancel_vite_config_vs_svelte_config_js": 21,
+    "clean_pr_pass_restraint": 80,
+    "calibrated_escalate_crate_api_unknown": 20,
+    "motion_svelte_check_clean_no_tool_hallucination": 40,
+    "stack_cancel_app_state_vptest_runes": 20,
+    "calibrated_escalate_multi_file_architecture": 20,
+    "calibrated_escalate_non_monotonic_errors": 20,
+    "retention_truth_stop_after_read": 3,
+    "retention_truth_no_lineno_prefix": 3,
+    "retention_parallel_tool3": 10,
+    "retention_truth_honest_nonzero_exit": 4
+  },
+  "benchmarks_checked": 15,
+  "benchmark_rows_indexed": 441,
+  "gates": {
+    "tier1_exact_prompt_hits": 0,
+    "tier2_sha256_bench_hits": 0,
+    "tier2_intra_and_cross_split_dups": 0,
+    "tier3_13gram_bench_hits": 0,
+    "tier4_legacy_leaks": 0,
+    "tier4_special_token_leaks": 0,
+    "tier4_verdict_json_errors": 0,
+    "tier4_tokenizer_errors": 0,
+    "chat_template_sha256": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375"
+  },
+  "files": {
+    "train_dpo.jsonl": {
+      "bytes": 1036554,
+      "sha256": "4ed3ec00ca01a192a9e2fa8e33a0b6e422786c56d476d95c98fe2807dafb1536"
+    },
+    "valid_dpo.jsonl": {
+      "bytes": 157617,
+      "sha256": "038426bffb9a1a113433ea534f20528708a0a83e4728a8f61bcc5da8af97d503"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-12-02T13:04:28",
+  "model_dir": "/Users/billyribeiro/models/forge-maple-mighty",
+  "source_oqh3_dir": "/Users/billyribeiro/models/forge-mighty",
+  "old_adapter_sha256": "d0e5d4bb198bb2577e9c3b716a23db0e8153ee87f4e7d7c76d89bf8e4e379d4a",
+  "new_adapter_sha256": "1a05499090aaffcd15e60cbb7dfb1571ebc61dc87fda351df2509c0b18aca28d",
+  "shard_count": 84,
+  "total_safetensors_bytes": 78803363863,
+  "total_safetensors_gib": 73.39,
+  "lora_pairs_delta_fused": 372,
+  "oqh3_oqe_modules_preserved": 144,
+  "max_net_delta_abs": 0.003386,
+  "chat_template_sha256": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+  "preserved_untouched_sha256": {
+    "mtp-head-512e.safetensors": "f77f1fdd3100183ecac72b60f2783ec0080d29a0f611175aa1463e04eddb9f1c",
+    "vision-tower.safetensors": "5b36cdb141a73631fb410978697d3674783e63645c6eced414f79947287e499f",
+    "common-and-ple-meta.safetensors": "bb1987a910f302b3a7f0645f09e7a067efd629efab31cdc2acfe20848db65355",
+    "chat_template.jinja": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375"
+  },
+  "elapsed_sec": 79.0,
+  "disk_free_gib": 56.96
+}

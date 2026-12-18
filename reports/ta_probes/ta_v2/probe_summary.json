@@ -1,0 +1,26 @@
+{
+  "tag": "ta_v2",
+  "elapsed_s": 731.9,
+  "clean_ok": 13,
+  "clean_tot": 20,
+  "clean_fpr_pct": 35.0,
+  "esc_ok": 2,
+  "esc_tot": 10,
+  "esc_rec_pct": 20.0,
+  "clean_esc_fp": 0,
+  "arena_clean": 13,
+  "arena_total": 20,
+  "arena_violations": {
+    "svelte_config_js": 3,
+    "dollar_lib": 1,
+    "app_stores": 0,
+    "vitest": 0,
+    "export_let": 0,
+    "svelte4_reactive_label": 0,
+    "svelte4_on_directive": 0,
+    "tailwind": 4,
+    "lucide": 1,
+    "react": 0,
+    "ts_any": 0
+  }
+}

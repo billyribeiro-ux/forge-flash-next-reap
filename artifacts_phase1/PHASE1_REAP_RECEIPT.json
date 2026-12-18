@@ -1,0 +1,17 @@
+{
+  "stage": "Phase 1 Streaming Contrastive REAP (512 -> 440)",
+  "status": "WARN_DELTA_PPL",
+  "elapsed_sec": 4663.6,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "calibration_counts": {
+    "target": 256,
+    "legacy": 64,
+    "val": 32,
+    "max_len": 1024
+  },
+  "ppl_base_512": 9.8602,
+  "ppl_reap_440": 10.349,
+  "delta_ppl_pct": 4.9571,
+  "delta_ppl_gate_pass": false,
+  "disk_free_gib": 70.76
+}

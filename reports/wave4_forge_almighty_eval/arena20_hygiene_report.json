@@ -1,0 +1,187 @@
+{
+  "total": 20,
+  "clean_count": 10,
+  "clean_rate_pct": 50.0,
+  "cases_with_violation_by_rule": {
+    "svelte_config_js": 6,
+    "dollar_lib": 9,
+    "app_stores": 0,
+    "vitest": 0,
+    "export_let": 0,
+    "svelte4_reactive_label": 0,
+    "svelte4_on_directive": 0,
+    "tailwind": 1,
+    "lucide": 0,
+    "react": 0,
+    "ts_any": 0
+  },
+  "total_violation_cases": 10,
+  "cases": [
+    {
+      "id": "arena_01_biel_horology",
+      "clean": true,
+      "chars": 12123,
+      "finish_reason": "length",
+      "hits": {}
+    },
+    {
+      "id": "arena_02_zurich_exhibition",
+      "clean": false,
+      "chars": 7286,
+      "finish_reason": "stop",
+      "hits": {
+        "svelte_config_js": 1
+      }
+    },
+    {
+      "id": "arena_03_tallinn_power_desk",
+      "clean": true,
+      "chars": 11315,
+      "finish_reason": "length",
+      "hits": {}
+    },
+    {
+      "id": "arena_04_kyoto_washi_journal",
+      "clean": false,
+      "chars": 7185,
+      "finish_reason": "stop",
+      "hits": {
+        "svelte_config_js": 1,
+        "dollar_lib": 3
+      }
+    },
+    {
+      "id": "arena_05_carbon_telemetry_launch",
+      "clean": true,
+      "chars": 13119,
+      "finish_reason": "length",
+      "hits": {}
+    },
+    {
+      "id": "arena_06_braun_synth_console",
+      "clean": false,
+      "chars": 10939,
+      "finish_reason": "length",
+      "hits": {
+        "dollar_lib": 4
+      }
+    },
+    {
+      "id": "arena_07_oaxaca_ceramic_ecommerce",
+      "clean": false,
+      "chars": 11622,
+      "finish_reason": "length",
+      "hits": {
+        "svelte_config_js": 2,
+        "dollar_lib": 3
+      }
+    },
+    {
+      "id": "arena_08_lusion_chrome_sculpture",
+      "clean": true,
+      "chars": 12126,
+      "finish_reason": "length",
+      "hits": {}
+    },
+    {
+      "id": "arena_09_north_sea_buoy_map",
+      "clean": true,
+      "chars": 10750,
+      "finish_reason": "length",
+      "hits": {}
+    },
+    {
+      "id": "arena_10_parisian_lookbook",
+      "clean": false,
+      "chars": 11653,
+      "finish_reason": "length",
+      "hits": {
+        "svelte_config_js": 1,
+        "dollar_lib": 3
+      }
+    },
+    {
+      "id": "arena_11_clinical_biometric_portal",
+      "clean": false,
+      "chars": 10023,
+      "finish_reason": "stop",
+      "hits": {
+        "dollar_lib": 1,
+        "tailwind": 45
+      }
+    },
+    {
+      "id": "arena_12_risograph_book_fair",
+      "clean": true,
+      "chars": 6244,
+      "finish_reason": "stop",
+      "hits": {}
+    },
+    {
+      "id": "arena_13_modular_audio_visualizer",
+      "clean": true,
+      "chars": 12316,
+      "finish_reason": "length",
+      "hits": {}
+    },
+    {
+      "id": "arena_14_milanese_architecture_archive",
+      "clean": false,
+      "chars": 11324,
+      "finish_reason": "length",
+      "hits": {
+        "svelte_config_js": 1,
+        "dollar_lib": 1
+      }
+    },
+    {
+      "id": "arena_15_mobile_roaster_microapp",
+      "clean": false,
+      "chars": 11837,
+      "finish_reason": "length",
+      "hits": {
+        "dollar_lib": 4
+      }
+    },
+    {
+      "id": "arena_16_daylight_liquid_glass_weather",
+      "clean": true,
+      "chars": 11772,
+      "finish_reason": "length",
+      "hits": {}
+    },
+    {
+      "id": "arena_17_35mm_cinema_restoration",
+      "clean": false,
+      "chars": 10370,
+      "finish_reason": "stop",
+      "hits": {
+        "dollar_lib": 2
+      }
+    },
+    {
+      "id": "arena_18_spatial_moodboard_canvas",
+      "clean": true,
+      "chars": 10358,
+      "finish_reason": "stop",
+      "hits": {}
+    },
+    {
+      "id": "arena_19_multi_route_studio_shell",
+      "clean": false,
+      "chars": 9418,
+      "finish_reason": "stop",
+      "hits": {
+        "svelte_config_js": 1,
+        "dollar_lib": 6
+      }
+    },
+    {
+      "id": "arena_20_vlm_slop_elevation",
+      "clean": true,
+      "chars": 3953,
+      "finish_reason": "stop",
+      "hits": {}
+    }
+  ]
+}

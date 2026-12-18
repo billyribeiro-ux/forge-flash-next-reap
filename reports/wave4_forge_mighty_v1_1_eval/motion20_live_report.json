@@ -1,0 +1,427 @@
+{
+  "total": 20,
+  "passed": 3,
+  "pass_rate_pct": 15.0,
+  "leaked_raf_total": 0,
+  "console_err_total": 0,
+  "webgl_err_total": 0,
+  "cls_violations": 0,
+  "cases": [
+    {
+      "id": "motion_bench_01",
+      "medium": "glsl_webgl2_ogl",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_02",
+      "medium": "glsl_webgl2_ogl",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_03",
+      "medium": "glsl_webgl2_ogl",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_04",
+      "medium": "glsl_webgl2_ogl",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_05",
+      "medium": "bespoke_3d_camera_particles",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "frozen_time_motion(delta_time=0.0 < 0.0005)"
+      ]
+    },
+    {
+      "id": "motion_bench_06",
+      "medium": "bespoke_3d_camera_particles",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_07",
+      "medium": "bespoke_3d_camera_particles",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "console_errors(1)",
+        "webgl_glsl_errors(253)"
+      ]
+    },
+    {
+      "id": "motion_bench_08",
+      "medium": "bespoke_3d_camera_particles",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_09",
+      "medium": "gsap_lenis_scroll_layout",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_10",
+      "medium": "gsap_lenis_scroll_layout",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_11",
+      "medium": "gsap_lenis_scroll_layout",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_12",
+      "medium": "gsap_lenis_scroll_layout",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_13",
+      "medium": "kinetic_typography_svg",
+      "passed": true,
+      "rc": 0,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": []
+    },
+    {
+      "id": "motion_bench_14",
+      "medium": "kinetic_typography_svg",
+      "passed": true,
+      "rc": 0,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": []
+    },
+    {
+      "id": "motion_bench_15",
+      "medium": "kinetic_typography_svg",
+      "passed": true,
+      "rc": 0,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": []
+    },
+    {
+      "id": "motion_bench_16",
+      "medium": "kinetic_typography_svg",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_17",
+      "medium": "canvas2d_micro_native_css",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte",
+        "src/constellation.ts"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_18",
+      "medium": "canvas2d_micro_native_css",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_19",
+      "medium": "canvas2d_micro_native_css",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "svelte_check_failed(rc=1)"
+      ]
+    },
+    {
+      "id": "motion_bench_20",
+      "medium": "canvas2d_micro_native_css",
+      "passed": false,
+      "rc": 1,
+      "files": [
+        "src/App.svelte"
+      ],
+      "svelte_check_rc": null,
+      "oxlint_rc": null,
+      "cls": 0.0,
+      "leaked_rafs": 0,
+      "console_errors": 0,
+      "webgl_errors": 0,
+      "delta_time": null,
+      "delta_scroll": null,
+      "delta_pointer": null,
+      "failure_reasons": [
+        "frozen_time_motion(delta_time=0.0 < 0.0005)"
+      ]
+    }
+  ]
+}

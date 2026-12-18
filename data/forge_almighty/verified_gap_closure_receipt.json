@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-02T20:27:42",
+  "gates": {
+    "vite_plus_tooling": {
+      "total": 36,
+      "passed": 36,
+      "failed": 0,
+      "errors": []
+    },
+    "ts_node_audit_systems": {
+      "total": 36,
+      "passed": 36,
+      "failed": 0,
+      "errors": []
+    },
+    "valibot_1_5_apis": {
+      "total": 24,
+      "passed": 24,
+      "failed": 0,
+      "errors": []
+    },
+    "sab_post_patch_compile_105": {
+      "total": 105,
+      "passed": 105,
+      "failed": 0,
+      "errors": []
+    }
+  },
+  "total_passed": 201,
+  "total_failed": 0,
+  "elapsed_s": 234.62
+}

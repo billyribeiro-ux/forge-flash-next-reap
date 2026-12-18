@@ -1,0 +1,52 @@
+{
+  "mission": "FORGE-FLASH-NEXT-REAP v1 Phase 0 Preflight",
+  "date": "2026-11-30",
+  "compute_units_spent": 0,
+  "status": "PASS_READY_FOR_GREEN_LIGHT",
+  "hf_audit": {
+    "repo_id": "Qwen/Qwen3.8-Flash-Next",
+    "revision": "812d96e10a0dd82b69d749e68693698cf6c36daa",
+    "last_modified": "2026-11-07T04:42:40.000Z",
+    "model_type": "qwen4_exp",
+    "total_bytes": 360023343554,
+    "total_gib": 335.298,
+    "safetensor_shards": 131,
+    "total_tensors": 1658,
+    "chat_template_sha256": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+    "layers": {"total": 48, "linear_attention_gdn": 36, "full_attention_qsa": 12},
+    "moe": {"num_experts": 512, "top_k": 10, "shared_experts": 1, "moe_intermediate_size": 640},
+    "ple": {"layer_id_1indexed": 2, "split_ngram_parts": 128, "shards": 33, "approx_params_b": 51.7},
+    "mtp": {"num_hidden_layers": 1, "num_experts": 512, "tensors": 31}
+  },
+  "omlx_audit": {
+    "version": "0.8.4",
+    "qwen4_exp_native": true,
+    "qwen4_ple_ssd_offload_native": true,
+    "bonsai_t5_ternary_moe_supported": false,
+    "bonsai_t5_blocker": "omlx/patches/bonsai_t5_load.py:74 requires ndim == 2 (dense QuantizedLinear only)",
+    "supported_lowbit_moe_formats": ["oQ2", "oQ2.5", "oQ2.7", "oQ3", "oQ3.5", "oQ4e", "oQh2", "oQh2.5", "oQh2.7", "oQh3", "oQh4"],
+    "oqh_qwen4_exp_proof": "omlx/oqh/targets.py:117 QWEN4_EXP = Scheme(_ROUTED_ROLES, tensor_parallel=False, group_scales=True)",
+    "mtp_pruned_trunk_zero_patch": true,
+    "mtp_pruned_trunk_config_key": "text_config.mtp_num_experts = 512 (language.py:4930-4938)"
+  },
+  "recommended_target": {
+    "trunk_experts": 440,
+    "mtp_experts": 512,
+    "primary_quant": "oQh3 (~3.05 bpw routed, ~43.21 GiB resident on 96 GiB M3 Ultra)",
+    "secondary_quant": "oQh2.5 (~2.55 bpw routed, ~37.17 GiB resident on 96 GiB M3 Ultra)",
+    "fallback_oq4e_target_experts": 384
+  },
+  "calibration_pack": {
+    "target_rows": 1200,
+    "target_sha256": "fff533f05d006ce6725bd37f0823e3a7243c0e3ec74a74a0e0fd6af361d4b3c0",
+    "legacy_rows": 200,
+    "legacy_sha256": "604e9bad73a204964410562de63daba20c98bf4ba870e34eed5944a489e6fade",
+    "frozen_benchmarks_checked": 15,
+    "total_leakage_hits": 0
+  },
+  "harness_verification": {
+    "unit_tests_passed": 7,
+    "unit_tests_total": 7,
+    "negative_probes_fail_closed_rc1": 11
+  }
+}

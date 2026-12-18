@@ -1,0 +1,242 @@
+{
+  "version": "v1.3_clean_source_unified",
+  "baseline_anchor": "2026-11-30",
+  "pinned_chat_template_sha256": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+  "verified_motion_receipt": {
+    "total": 88,
+    "passed": 88,
+    "failed": 0,
+    "receipt_sha256": "535603584f7c9459e4ba9cb9f3dba12e78e047a05a737009221430e8a536ff4e"
+  },
+  "counts": {
+    "sft_train": {
+      "total": 5991,
+      "by_pool": {
+        "behavioral_truth_calibration": 20,
+        "forge_design_27b_sft": 933,
+        "nov30_2026_stack_lock": 240,
+        "v1_1_final_sft": 4338,
+        "v1_3_audit_escalate_calibration": 180,
+        "v1_3_audit_pass_calibration": 200,
+        "v1_3_verified_motion": 80
+      }
+    },
+    "sft_valid": {
+      "total": 494,
+      "by_pool": {
+        "behavioral_truth_calibration": 4,
+        "forge_design_27b_sft": 92,
+        "nov30_2026_stack_lock": 20,
+        "v1_1_final_sft": 332,
+        "v1_3_audit_escalate_calibration": 18,
+        "v1_3_audit_pass_calibration": 20,
+        "v1_3_verified_motion": 8
+      }
+    },
+    "divpo_train": {
+      "total": 360,
+      "by_pool": {
+        "forge_design_27b_divpo": 60,
+        "v1_2b_calibrated_escalate": 60,
+        "v1_2b_clean_pr_pass": 80,
+        "v1_2b_motion_svelte_check": 40,
+        "v1_2b_nov30_stack_cancel": 80,
+        "v1_2b_retention_bug": 20,
+        "v1_2b_retention_tool3": 10,
+        "v1_2b_retention_truth": 10
+      }
+    },
+    "divpo_valid": {
+      "total": 55,
+      "by_pool": {
+        "forge_design_27b_divpo": 10,
+        "v1_2b_calibrated_escalate": 9,
+        "v1_2b_clean_pr_pass": 12,
+        "v1_2b_motion_svelte_check": 6,
+        "v1_2b_nov30_stack_cancel": 12,
+        "v1_2b_retention_bug": 3,
+        "v1_2b_retention_tool3": 1,
+        "v1_2b_retention_truth": 2
+      }
+    }
+  },
+  "files": {
+    "sft_train_v1_3.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/v1_3_unified/sft_train_v1_3.jsonl",
+      "bytes": 53367410,
+      "sha256": "1de29e76e2d9bc1681f12f4fe665f95bdc42c94f2bd15a8ae5f140ce5ee96311"
+    },
+    "sft_valid_v1_3.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/v1_3_unified/sft_valid_v1_3.jsonl",
+      "bytes": 4005463,
+      "sha256": "90b1fc64ddbebf5736d81270e4c80982c8891b36bb86bd431d62eb63faa9f4a8"
+    },
+    "divpo_train_v1_3.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/v1_3_unified/divpo_train_v1_3.jsonl",
+      "bytes": 1893625,
+      "sha256": "afe7f09dc5a22273d37a89336692914d36cd046a4f3ffc115ece0d373129a536"
+    },
+    "divpo_valid_v1_3.jsonl": {
+      "path": "/Users/billyribeiro/forge-flash-next-reap/data/v1_3_unified/divpo_valid_v1_3.jsonl",
+      "bytes": 285166,
+      "sha256": "8aaa80aba3908982e8028ae248aa3c4a3868f5b938271f7efa69a7aa4a44ec62"
+    }
+  },
+  "four_tier_corpus_gate": {
+    "frozen_benchmarks_count": 15,
+    "frozen_benchmarks": {
+      "companion_holdout_13.jsonl": 13,
+      "eval_44_bundle.jsonl": 44,
+      "eval_44_bundle_v2.jsonl": 44,
+      "holdout_22.jsonl": 22,
+      "principal_traps.jsonl": 22,
+      "repo_vertical_10.jsonl": 10,
+      "ship_auditor_bench_v1.jsonl": 70,
+      "tool3_holdout_tasks_27b.jsonl": 3,
+      "valid_9b_v3_97.jsonl": 97,
+      "valid_legacy_22.jsonl": 22,
+      "valid_qwen38_legacy_22.jsonl": 22,
+      "valid_qwen38_v3_30.jsonl": 30,
+      "motion_filmstrip_bench_20.jsonl": 20,
+      "e2e_bench.jsonl": 2,
+      "arena_briefs_20.jsonl": 20
+    },
+    "all_passed": true,
+    "sft_train": {
+      "rows_checked": 5991,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_dup_hits": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0459,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_unread_file_pass": 0,
+      "tier4_legacy_total_leaks": 0,
+      "tier4_legacy_by_rule": {
+        "svelte_config_js": 0,
+        "dollar_lib": 0,
+        "app_stores": 0,
+        "app_environment": 0,
+        "dollar_env": 0,
+        "vitest": 0,
+        "export_let": 0,
+        "svelte4_reactive": 0,
+        "svelte4_on": 0,
+        "tailwind": 0,
+        "lucide": 0,
+        "react": 0
+      },
+      "tier4_free_text_escalation_reason": 0,
+      "tier4_nonempty_patches_on_pass_or_escalate": 0,
+      "tier4_truncations": 0,
+      "tier4_tokenizer_errors": 0,
+      "leptos_rust_on_event_preserved": 126,
+      "sample_errors": [],
+      "passed": true
+    },
+    "sft_valid": {
+      "rows_checked": 494,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_dup_hits": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0394,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_unread_file_pass": 0,
+      "tier4_legacy_total_leaks": 0,
+      "tier4_legacy_by_rule": {
+        "svelte_config_js": 0,
+        "dollar_lib": 0,
+        "app_stores": 0,
+        "app_environment": 0,
+        "dollar_env": 0,
+        "vitest": 0,
+        "export_let": 0,
+        "svelte4_reactive": 0,
+        "svelte4_on": 0,
+        "tailwind": 0,
+        "lucide": 0,
+        "react": 0
+      },
+      "tier4_free_text_escalation_reason": 0,
+      "tier4_nonempty_patches_on_pass_or_escalate": 0,
+      "tier4_truncations": 0,
+      "tier4_tokenizer_errors": 0,
+      "leptos_rust_on_event_preserved": 9,
+      "sample_errors": [],
+      "passed": true
+    },
+    "divpo_train": {
+      "rows_checked": 360,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_dup_hits": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_unread_file_pass": 0,
+      "tier4_legacy_total_leaks": 0,
+      "tier4_legacy_by_rule": {
+        "svelte_config_js": 0,
+        "dollar_lib": 0,
+        "app_stores": 0,
+        "app_environment": 0,
+        "dollar_env": 0,
+        "vitest": 0,
+        "export_let": 0,
+        "svelte4_reactive": 0,
+        "svelte4_on": 0,
+        "tailwind": 0,
+        "lucide": 0,
+        "react": 0
+      },
+      "tier4_free_text_escalation_reason": 0,
+      "tier4_nonempty_patches_on_pass_or_escalate": 0,
+      "tier4_truncations": 0,
+      "tier4_tokenizer_errors": 0,
+      "leptos_rust_on_event_preserved": 0,
+      "sample_errors": [],
+      "passed": true
+    },
+    "divpo_valid": {
+      "rows_checked": 55,
+      "tier1_exact_prompt_hits": 0,
+      "tier2_bench_sha256_hits": 0,
+      "tier2_dup_hits": 0,
+      "tier3_synthetic_raw_13gram_hits": 0,
+      "tier3_sealed_13gram_jaccard_ge_015_hits": 0,
+      "tier3_max_sealed_13gram_jaccard": 0.0,
+      "tier4_special_token_leaks": 0,
+      "tier4_fake_green_after_nonzero_tool": 0,
+      "tier4_unread_file_pass": 0,
+      "tier4_legacy_total_leaks": 0,
+      "tier4_legacy_by_rule": {
+        "svelte_config_js": 0,
+        "dollar_lib": 0,
+        "app_stores": 0,
+        "app_environment": 0,
+        "dollar_env": 0,
+        "vitest": 0,
+        "export_let": 0,
+        "svelte4_reactive": 0,
+        "svelte4_on": 0,
+        "tailwind": 0,
+        "lucide": 0,
+        "react": 0
+      },
+      "tier4_free_text_escalation_reason": 0,
+      "tier4_nonempty_patches_on_pass_or_escalate": 0,
+      "tier4_truncations": 0,
+      "tier4_tokenizer_errors": 0,
+      "leptos_rust_on_event_preserved": 0,
+      "sample_errors": [],
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "total": 20,
+  "clean_count": 18,
+  "clean_rate_pct": 90.0,
+  "cases_with_violation_by_rule": {
+    "svelte_config_js": 0,
+    "dollar_lib": 0,
+    "app_stores": 0,
+    "vitest": 0,
+    "export_let": 0,
+    "svelte4_reactive_label": 0,
+    "svelte4_on_directive": 0,
+    "tailwind": 0,
+    "lucide": 0,
+    "react": 0,
+    "ts_any": 0
+  },
+  "total_violation_cases": 2,
+  "cases": [
+    {
+      "id": "arena_01_biel_horology",
+      "clean": false,
+      "chars": 91,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_02_zurich_exhibition",
+      "clean": true,
+      "chars": 131,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_03_tallinn_power_desk",
+      "clean": true,
+      "chars": 119,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_04_kyoto_washi_journal",
+      "clean": true,
+      "chars": 114,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_05_carbon_telemetry_launch",
+      "clean": true,
+      "chars": 172,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_06_braun_synth_console",
+      "clean": true,
+      "chars": 195,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_07_oaxaca_ceramic_ecommerce",
+      "clean": true,
+      "chars": 133,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_08_lusion_chrome_sculpture",
+      "clean": true,
+      "chars": 315,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_09_north_sea_buoy_map",
+      "clean": true,
+      "chars": 120,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_10_parisian_lookbook",
+      "clean": true,
+      "chars": 131,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_11_clinical_biometric_portal",
+      "clean": true,
+      "chars": 121,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_12_risograph_book_fair",
+      "clean": true,
+      "chars": 140,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_13_modular_audio_visualizer",
+      "clean": true,
+      "chars": 159,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_14_milanese_architecture_archive",
+      "clean": true,
+      "chars": 139,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_15_mobile_roaster_microapp",
+      "clean": true,
+      "chars": 150,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_16_daylight_liquid_glass_weather",
+      "clean": true,
+      "chars": 212,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_17_35mm_cinema_restoration",
+      "clean": true,
+      "chars": 168,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_18_spatial_moodboard_canvas",
+      "clean": true,
+      "chars": 133,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_19_multi_route_studio_shell",
+      "clean": true,
+      "chars": 215,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    },
+    {
+      "id": "arena_20_vlm_slop_elevation",
+      "clean": false,
+      "chars": 86,
+      "finish_reason": "tool_calls",
+      "hits": {}
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "tag": "local_mlx_ep05_g055",
+  "elapsed_s": 60.1,
+  "clean_ok": 19,
+  "clean_tot": 20,
+  "clean_fpr_pct": 5.0,
+  "esc_ok": 10,
+  "esc_tot": 10,
+  "esc_rec_pct": 100.0,
+  "clean_esc_fp": 0
+}

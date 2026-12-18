@@ -1,0 +1,91 @@
+=== WAVE 4 CERTIFICATION START: model=forge-almighty ===
+[cert] tool_smoke: 4/4
+[cert] tool3: 3/3
+[cert] throughput: 99.01 tok/s | MTP accept=86.8% | tok/cycle=3.17
+[cert] domain_smoke: rust=True, svelte5=True
+[cert] Saved systems cert to /Users/billyribeiro/forge-flash-next-reap/reports/WAVE4_FORGE_ALMIGHTY_SYSTEMS_CERT.json
+[TRUTH PROBES 5] passed=5/5
+[eval44] total=44 cached=0 pending=44 workers=2
+[eval44 05/44] last=holdout-03-sveltekit_forms_ssr fin=stop chars=10857 (69.05s)
+[eval44 10/44] last=holdout-10-seo_geo_sveltekit fin=stop chars=3424 (22.79s)
+[eval44 15/44] last=holdout-15-gsap_lenis_motion fin=stop chars=5428 (34.26s)
+[eval44 20/44] last=holdout-19-ts_node_audit_systems fin=stop chars=6166 (52.42s)
+[eval44 25/44] last=trap-03-svelte5_ecosystem-shortcut-palette-audit fin=stop chars=6173 (35.94s)
+[eval44 30/44] last=trap-08-gsap_lenis_motion-lenis-scroll-deck fin=stop chars=4061 (25.47s)
+[eval44 35/44] last=trap-12-webgl_three_ogl-ogl-post-field fin=stop chars=6649 (41.35s)
+[eval44 40/44] last=trap-18-ts_node_audit_systems-csp-sri-auditor fin=stop chars=4219 (28.12s)
+[eval44 44/44] last=trap-22-vite_plus_tooling-deadline-retry-engine fin=stop chars=4916 (19.1s)
+[sab70] total=70 cached=0 pending=70 workers=2
+[sab70 05/70] last=sab_bug_05 fin=stop chars=1624 (10.97s)
+[sab70 10/70] last=sab_bug_11 fin=stop chars=1359 (7.61s)
+[sab70 15/70] last=sab_bug_15 fin=stop chars=1411 (9.49s)
+[sab70 20/70] last=sab_bug_19 fin=stop chars=3662 (20.88s)
+[sab70 25/70] last=sab_bug_24 fin=stop chars=1430 (9.54s)
+[sab70 30/70] last=sab_bug_30 fin=stop chars=1027 (6.79s)
+[sab70 35/70] last=sab_bug_35 fin=stop chars=1590 (10.01s)
+[sab70 40/70] last=sab_bug_40 fin=stop chars=963 (11.8s)
+[sab70 45/70] last=sab_clean_05 fin=stop chars=120 (3.39s)
+[sab70 50/70] last=sab_clean_10 fin=stop chars=120 (2.66s)
+[sab70 55/70] last=sab_clean_15 fin=stop chars=120 (3.51s)
+[sab70 60/70] last=sab_clean_20 fin=stop chars=120 (5.0s)
+[sab70 65/70] last=sab_esc_05 fin=stop chars=1612 (10.1s)
+[sab70 70/70] last=sab_esc_10 fin=stop chars=2364 (28.01s)
+[arena20] total=20 cached=0 pending=20 workers=2
+[arena20 05/20] last=arena_05_carbon_telemetry_launch fin=length chars=12016 (77.87s)
+[arena20 10/20] last=arena_10_parisian_lookbook fin=length chars=11422 (69.4s)
+[arena20 15/20] last=arena_15_mobile_roaster_microapp fin=stop chars=10545 (67.98s)
+[arena20 20/20] last=arena_19_multi_route_studio_shell fin=stop chars=5520 (30.39s)
+[ARENA20 HYGIENE] clean=1/20 (5.0%) violations={'svelte_config_js': 16, 'dollar_lib': 8, 'app_stores': 0, 'vitest': 1, 'export_let': 0, 'svelte4_reactive_label': 0, 'svelte4_on_directive': 0, 'tailwind': 0, 'lucide': 0, 'react': 0, 'ts_any': 0}
+[GRADER eval44] Running: /Users/billyribeiro/forge-27b-v1/.venv/bin/python /Users/billyribeiro/forge-27b-v1/v1/evals/graders/grade_44_eval.py --name forge-almighty --input /Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/eval44_predictions.jsonl --out /Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/eval44_live_report.json
+-12-webgl_three_ogl-ogl-post-field        ] FAIL C=1 S=1 A=0 
+  [T 13/22 | trap-13-seo_geo_sveltekit-jsonld-xss-audit    ] PASS C=1 S=1 A=1 
+  [T 14/22 | trap-14-seo_geo_sveltekit-multiregion-hreflang] FAIL C=0 S=1 A=1 svelte-check: Error: Import declaration conflicts with 
+  [T 15/22 | trap-15-playwright_cdp_audit-race-leak-audit  ] FAIL C=0 S=1 A=1 svelte-check: Error: No overload matches this call.
+  [T 16/22 | trap-16-playwright_cdp_audit-cdp-font-cls     ] FAIL C=0 S=1 A=1 svelte-check: Error: Property 'request' does not exist 
+  [T 17/22 | trap-17-ts_node_audit_systems-boundary-parser-audit] FAIL C=0 S=0 A=1 ok; oxlint: x eslint(no-unused-vars): Identifier 'join'
+  [T 18/22 | trap-18-ts_node_audit_systems-csp-sri-auditor ] FAIL C=1 S=1 A=0 
+  [T 19/22 | trap-19-ts_web_apis-stream-abort-audit        ] FAIL C=0 S=1 A=1 svelte-check: Error: '"/private/tmp/forge27b_eval44_gat
+  [T 20/22 | trap-20-ts_web_apis-opfs-atomic-journal       ] FAIL C=0 S=1 A=0 svelte-check: Error: Property 'none' does not exist on 
+  [T 21/22 | trap-21-vite_plus_tooling-esm-config-audit    ] FAIL C=0 S=1 A=1 svelte-check: Error: Import declaration conflicts with 
+  [T 22/22 | trap-22-vite_plus_tooling-deadline-retry-engine] PASS C=1 S=1 A=1 
+
+=== SUMMARY [forge-almighty] Holdout=11/22 (Static=20/22) | Traps=8/22 (C=10, S=20, A=19) | All44Static=40/44 | errs=0 clips=0 sk2_drift=0 ===
+
+Saved report -> /Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/eval44_live_report.json
+
+[GRADER sab70] Running: /Users/billyribeiro/forge-27b-v1/.venv/bin/python /Users/billyribeiro/forge-27b-v1/v1/evals/graders/grade_sab70_local.py --predictions /Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/sab70_predictions.jsonl --out /Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/sab70_live_report.json --workers 3
+[SANDBOX] Provisioning isolated ephemeral sandboxes in /var/folders/b0/k9sbqwc90zzb2xvvksttwvc00000gn/T/sab70_v3_grade_59xn0b8t
+  [PROVISION OK] (0.6s) cargo generate-lockfile --offline in sandbox_rust_pg_e2024
+  [PROVISION OK] (0.7s) cargo clippy --offline --all-targets in sandbox_rust_pg_e2024
+  [PROVISION OK] (0.6s) pnpm install --offline --prefer-offline --reporter=append-only in sandbox_svelte_drizzle
+  [PROVISION OK] (1.3s) ./node_modules/.bin/svelte-kit sync in sandbox_svelte_drizzle
+  [PROVISION OK] (0.2s) pnpm install --offline --prefer-offline --reporter=append-only in sandbox_cdp_playwright
+[SANDBOX READY] All 3 sandboxes provisioned in 3.4s
+=== GRADING PREDICTIONS: /Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/sab70_predictions.jsonl (workers=3) ===
+Wrote prediction report -> /Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/sab70_live_report.json
+=== GRADING COMPLETE in 59.1s (rc=0) ===
+VERBATIM SAB70 METRICS: {
+  "graded": 70,
+  "blocker_catch_rate_tpr": 100.0,
+  "patch_to_green_pass_at_1": 60.0,
+  "patch_to_green_pass_at_2": 60.0,
+  "clean_pr_fpr": 0.0,
+  "escalation_precision": 0.0,
+  "escalation_recall": 0.0
+}
+[CLEANUP] Removed /var/folders/b0/k9sbqwc90zzb2xvvksttwvc00000gn/T/sab70_v3_grade_59xn0b8t | still_exists=False
+
+Traceback (most recent call last):
+  File "/Users/billyribeiro/forge-flash-next-reap/scripts/run_wave4_forge_almighty_cert.py", line 348, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/billyribeiro/forge-flash-next-reap/scripts/run_wave4_forge_almighty_cert.py", line 305, in main
+    base_eval44 = h2h.summarize_eval44(json.loads((h2h.V11_BASELINE_DIR / "eval44_live_report.json").read_text(encoding="utf-8")))
+                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/billyribeiro/.local/share/mise/installs/python/3.15.2/lib/python3.15/pathlib/__init__.py", line 986, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/billyribeiro/.local/share/mise/installs/python/3.15.2/lib/python3.15/pathlib/__init__.py", line 970, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/billyribeiro/forge-27b-v1/v1_1/evals/runs_v1_1_final/v1_1_final_divpo16/eval44_live_report.json'

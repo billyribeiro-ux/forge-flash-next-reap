@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "dry_run": true
+  },
+  "weight_map": {
+    "model.language_model.layers.0.mlp.experts.down_proj": "model-00001-of-00005.safetensors",
+    "model.language_model.layers.0.mlp.experts.gate_up_proj": "model-00001-of-00005.safetensors",
+    "model.language_model.layers.0.mlp.gate.weight": "model-00001-of-00005.safetensors",
+    "model.language_model.layers.0.mlp.shared_expert.gate_proj.weight": "model-00001-of-00005.safetensors",
+    "model.language_model.layers.1.mlp.experts.down_proj": "model-00002-of-00005.safetensors",
+    "model.language_model.layers.1.mlp.experts.gate_up_proj": "model-00002-of-00005.safetensors",
+    "model.language_model.layers.1.mlp.gate.weight": "model-00002-of-00005.safetensors",
+    "model.language_model.layers.1.mlp.shared_expert.gate_proj.weight": "model-00002-of-00005.safetensors",
+    "model.language_model.layers.2.mlp.experts.down_proj": "model-00003-of-00005.safetensors",
+    "model.language_model.layers.2.mlp.experts.gate_up_proj": "model-00003-of-00005.safetensors",
+    "model.language_model.layers.2.mlp.gate.weight": "model-00003-of-00005.safetensors",
+    "model.language_model.layers.2.mlp.shared_expert.gate_proj.weight": "model-00003-of-00005.safetensors",
+    "model.language_model.layers.3.mlp.experts.down_proj": "model-00004-of-00005.safetensors",
+    "model.language_model.layers.3.mlp.experts.gate_up_proj": "model-00004-of-00005.safetensors",
+    "model.language_model.layers.3.mlp.gate.weight": "model-00004-of-00005.safetensors",
+    "model.language_model.layers.3.mlp.shared_expert.gate_proj.weight": "model-00004-of-00005.safetensors",
+    "mtp.layers.0.mlp.gate.weight": "model-00005-of-00005.safetensors",
+    "mtp.layers.0.mlp.experts.gate_up_proj": "model-00005-of-00005.safetensors",
+    "mtp.layers.0.mlp.experts.down_proj": "model-00005-of-00005.safetensors"
+  }
+}

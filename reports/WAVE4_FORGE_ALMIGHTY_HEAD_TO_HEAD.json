@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-04T02:18:03",
+  "candidate_model": "forge-almighty",
+  "baseline_model": "forge-27b-v1_1-6bit-mtp-vision (v1_1_final_divpo16)",
+  "elapsed_s": 1821.26,
+  "artifacts": {
+    "systems_cert": "/Users/billyribeiro/forge-flash-next-reap/reports/WAVE4_FORGE_ALMIGHTY_SYSTEMS_CERT.json",
+    "truth_probes_5": "/Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/truth_probes_5_report.json",
+    "eval44_report": "/Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/eval44_live_report.json",
+    "sab70_report": "/Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/sab70_live_report.json",
+    "arena20_hygiene_report": "/Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_almighty_eval/arena20_hygiene_report.json"
+  },
+  "truth_probes_5": {
+    "passed": 5,
+    "total": 5,
+    "all_passed": true
+  },
+  "eval_44": {
+    "candidate": {
+      "holdout_pass": 9,
+      "holdout_total": 22,
+      "holdout_static_0hit": 21,
+      "traps_overall": 12,
+      "traps_compiler": 14,
+      "traps_static": 21,
+      "traps_assert": 18,
+      "traps_total": 22,
+      "all44_static_0hit": 42,
+      "errors": 0,
+      "length_clips": 0,
+      "sk2_gate_drift_count": 1
+    },
+    "v1_1_baseline": {},
+    "delta": {}
+  },
+  "sab_70": {
+    "candidate": {
+      "graded": 70,
+      "blocker_catch_rate_tpr": 100.0,
+      "patch_to_green_pass_at_1": 50.0,
+      "patch_to_green_pass_at_2": 50.0,
+      "clean_pr_fpr": 10.0,
+      "escalation_precision": 100.0,
+      "escalation_recall": 40.0
+    },
+    "v1_1_baseline": {},
+    "delta": {}
+  },
+  "motion_20": {
+    "status": "MISSING_BENCH",
+    "missing_path": "/Users/billyribeiro/forge-27b-v1/v1_1/evals/benchmarks/motion_filmstrip_bench_20.jsonl"
+  },
+  "arena_briefs_20_hygiene": {
+    "total": 20,
+    "clean_count": 10,
+    "clean_rate_pct": 50.0,
+    "cases_with_violation_by_rule": {
+      "svelte_config_js": 6,
+      "dollar_lib": 9,
+      "app_stores": 0,
+      "vitest": 0,
+      "export_let": 0,
+      "svelte4_reactive_label": 0,
+      "svelte4_on_directive": 0,
+      "tailwind": 1,
+      "lucide": 0,
+      "react": 0,
+      "ts_any": 0
+    }
+  }
+}

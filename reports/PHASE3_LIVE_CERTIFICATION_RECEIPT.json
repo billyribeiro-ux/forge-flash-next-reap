@@ -1,0 +1,97 @@
+{
+  "model": "forge-flash-next-reap440-oQh3",
+  "tool_smoke": {
+    "passed": 4,
+    "total": 4,
+    "details": [
+      {
+        "expected": "read_file",
+        "got": [
+          "read_file"
+        ],
+        "pass": true
+      },
+      {
+        "expected": "grep_search",
+        "got": [
+          "grep_search"
+        ],
+        "pass": true
+      },
+      {
+        "expected": "run_command",
+        "got": [
+          "run_command"
+        ],
+        "pass": true
+      },
+      {
+        "expected": "write_file",
+        "got": [
+          "write_file"
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "tool3": {
+    "passed": 3,
+    "total": 3,
+    "details": [
+      {
+        "tag": "parallel_2",
+        "tool_calls_count": 2,
+        "names": [
+          "read_file",
+          "grep_search"
+        ],
+        "pass": true
+      },
+      {
+        "tag": "parallel_2b",
+        "tool_calls_count": 2,
+        "names": [
+          "read_file",
+          "run_command"
+        ],
+        "pass": true
+      },
+      {
+        "tag": "parallel_3",
+        "tool_calls_count": 3,
+        "names": [
+          "read_file",
+          "read_file",
+          "grep_search"
+        ],
+        "pass": true
+      }
+    ]
+  },
+  "throughput_and_mtp": {
+    "completion_tokens": 320,
+    "generation_tok_s": 108.28,
+    "ttft_s": 0.35,
+    "mtp_accept_pct": 89.9,
+    "mtp_tok_per_cycle": 3.33,
+    "mtp_log_line": "2026-11-30 12:32:06,763 - omlx.patches.mlx_lm_mtp.batch_generator - INFO - [-] - MTP[8] finish=length tokens=320 cycles=96 tok/cycle=3.33 accept=222/247 (89.9%) depth[d1=85/93,d2=78/84,d3=59/70] d0=3 emits[init=2,draft=222,bonus=71,verify=25] timing[backbone=2669.2ms mtp=142.0ms sample=2.9ms cache=42.4ms]"
+  },
+  "domain_smoke": {
+    "rust_ed2024_axum_pass": true,
+    "svelte5_runes_pass": true,
+    "rust_preview": "```rust\nuse axum::{\n    extract::State,\n    http::StatusCode,\n    response::{IntoResponse, Response},\n    routing::get,\n    Json, Router,\n};\nuse serde::Serialize;\nuse std::sync::Arc;\nuse tokio::signal;\n\n#[derive(Clone)]\nstruct AppState {\n    // Add shared state here if needed\n}\n\n#[derive(Serialize)]\nstruct HealthResponse {\n    status: &'static str,\n}\n\nasync fn health(State(_state): State<AppState>",
+    "svelte_preview": "```svelte\n<script lang=\"ts\">\n  let count = $state(0);\n  let doubled = $derived(count * 2);\n\n  function increment() {\n    count += 1;\n  }\n\n  function decrement() {\n    count -= 1;\n  }\n</script>\n\n<button onclick={decrement}>-</button>\n<span>{count} (doubled: {doubled})</span>\n<button onclick={increment}>+</button>\n```"
+  },
+  "forge_cli": {
+    "forge doctor": {
+      "rc": 0,
+      "stdout": "{\n  \"omlx_base_url\": \"http://127.0.0.1:8000/v1\",\n  \"omlx_reachable\": true,\n  \"available_models\": [\n    \"forge-27b-v1_1-6bit-mtp-vision\",\n    \"forge-9b-v1_1-6bit\",\n    \"forge-9b-v1_1b-6bit\",\n    \"forge-flash-next-reap440-oQh3\"\n  ],\n  \"tier1_model\": \"forge-9b-v1_1b-6bit\",\n  \"tier1_ready\": true,\n  \"tier2_model\": \"forge-27b-v1_1-6bit-mtp-vision\",\n  \"tier2_ready\": true,\n  \"presence_penalty_zero_locked\": true,\n  \"sqlite_episodes\": 36,\n  \"enterprise_patterns_loaded\": 322,\n  \"tools_ready\": {\n    \"cargo\": true,\n    \"cargo-audit\": true,\n    \"cargo-nextest\": true,\n    \"chrome_cdp\": true,\n    \"git\": true,",
+      "stderr": ""
+    },
+    "which forge": {
+      "rc": 0,
+      "stdout": "/Users/billyribeiro/.cargo/bin/forge\n",
+      "stderr": ""
+    }
+  }
+}

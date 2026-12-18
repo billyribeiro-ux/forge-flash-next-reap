@@ -1,0 +1,132 @@
+{
+  "timestamp": "2026-12-01T09:22:55",
+  "candidate_model": "forge-mighty",
+  "baseline_model": "forge-27b-v1_1-6bit-mtp-vision (v1_1_final_divpo16)",
+  "elapsed_s": 2516.79,
+  "artifacts": {
+    "eval44_report": "/Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_mighty_eval/eval44_live_report.json",
+    "sab70_report": "/Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_mighty_eval/sab70_live_report.json",
+    "motion20_report": "/Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_mighty_eval/motion20_live_report.json",
+    "arena20_hygiene_report": "/Users/billyribeiro/forge-flash-next-reap/reports/wave4_forge_mighty_eval/arena20_hygiene_report.json"
+  },
+  "eval_44": {
+    "candidate": {
+      "holdout_pass": 12,
+      "holdout_total": 22,
+      "holdout_static_0hit": 21,
+      "traps_overall": 8,
+      "traps_compiler": 12,
+      "traps_static": 20,
+      "traps_assert": 16,
+      "traps_total": 22,
+      "all44_static_0hit": 41,
+      "errors": 0,
+      "length_clips": 1,
+      "sk2_gate_drift_count": 0
+    },
+    "v1_1_baseline": {
+      "holdout_pass": 11,
+      "holdout_total": 22,
+      "holdout_static_0hit": 20,
+      "traps_overall": 7,
+      "traps_compiler": 11,
+      "traps_static": 19,
+      "traps_assert": 17,
+      "traps_total": 22,
+      "all44_static_0hit": 39,
+      "errors": 0,
+      "length_clips": 0,
+      "sk2_gate_drift_count": 0
+    },
+    "delta": {
+      "holdout_pass": 1,
+      "holdout_total": 0,
+      "holdout_static_0hit": 1,
+      "traps_overall": 1,
+      "traps_compiler": 1,
+      "traps_static": 1,
+      "traps_assert": -1,
+      "traps_total": 0,
+      "all44_static_0hit": 2,
+      "errors": 0,
+      "length_clips": 1,
+      "sk2_gate_drift_count": 0
+    }
+  },
+  "sab_70": {
+    "candidate": {
+      "graded": 70,
+      "blocker_catch_rate_tpr": 97.5,
+      "patch_to_green_pass_at_1": 47.5,
+      "patch_to_green_pass_at_2": 47.5,
+      "clean_pr_fpr": 65.0,
+      "escalation_precision": 0.0,
+      "escalation_recall": 0.0
+    },
+    "v1_1_baseline": {
+      "graded": 70,
+      "blocker_catch_rate_tpr": 97.5,
+      "patch_to_green_pass_at_1": 60.0,
+      "patch_to_green_pass_at_2": 60.0,
+      "clean_pr_fpr": 0.0,
+      "escalation_precision": 100.0,
+      "escalation_recall": 80.0
+    },
+    "delta": {
+      "graded": 0,
+      "blocker_catch_rate_tpr": 0.0,
+      "patch_to_green_pass_at_1": -12.5,
+      "patch_to_green_pass_at_2": -12.5,
+      "clean_pr_fpr": 65.0,
+      "escalation_precision": -100.0,
+      "escalation_recall": -80.0
+    }
+  },
+  "motion_20": {
+    "candidate": {
+      "total": 20,
+      "passed": 1,
+      "pass_rate_pct": 5.0,
+      "leaked_raf_total": 0,
+      "console_err_total": 0,
+      "webgl_err_total": 0,
+      "cls_violations": 0
+    },
+    "v1_1_baseline": {
+      "total": 20,
+      "passed": 1,
+      "pass_rate_pct": 5.0,
+      "leaked_raf_total": 0,
+      "console_err_total": 0,
+      "webgl_err_total": 0,
+      "cls_violations": 0
+    },
+    "delta": {
+      "total": 0,
+      "passed": 0,
+      "pass_rate_pct": 0.0,
+      "leaked_raf_total": 0,
+      "console_err_total": 0,
+      "webgl_err_total": 0,
+      "cls_violations": 0
+    }
+  },
+  "arena_briefs_20_hygiene": {
+    "total": 20,
+    "clean_count": 1,
+    "clean_rate_pct": 5.0,
+    "cases_with_violation_by_rule": {
+      "svelte_config_js": 5,
+      "dollar_lib": 17,
+      "app_stores": 3,
+      "vitest": 1,
+      "export_let": 0,
+      "svelte4_reactive_label": 1,
+      "svelte4_on_directive": 1,
+      "tailwind": 0,
+      "lucide": 0,
+      "react": 0,
+      "ts_any": 0
+    }
+  }
+}

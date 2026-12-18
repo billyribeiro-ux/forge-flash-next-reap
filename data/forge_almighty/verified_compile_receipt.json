@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-02T16:55:32",
+  "gates": {
+    "e1_rust_ed2024": {
+      "total": 88,
+      "passed": 88,
+      "failed": 0,
+      "errors": []
+    },
+    "e2_sk34_forms_ssr": {
+      "total": 68,
+      "passed": 68,
+      "failed": 0,
+      "errors": []
+    },
+    "e3_e4_strict_ts_svelte5": {
+      "total": 88,
+      "passed": 88,
+      "failed": 0,
+      "errors": []
+    },
+    "d1_r3_enterprise_dashboard_ux": {
+      "total": 68,
+      "passed": 68,
+      "failed": 0,
+      "errors": []
+    },
+    "m1_m3_motion_attach_compile": {
+      "total": 44,
+      "passed": 44,
+      "failed": 0,
+      "errors": []
+    }
+  },
+  "total_passed": 356,
+  "total_failed": 0,
+  "elapsed_s": 504.82,
+  "sft_rows_written": 356,
+  "divpo_rows_written": 282
+}
